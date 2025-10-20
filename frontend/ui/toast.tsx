@@ -3,7 +3,10 @@ import * as ToastPrimitives from "@radix-ui/react-toast"
 import { cva, type VariantProps } from "class-variance-authority"
 import { X } from "lucide-react"
 
-import { cn } from "@/lib/utils"
+// local fallback for `cn` (class names) to avoid missing ./lib/utils module
+function cn(...classes: Array<string | false | null | undefined>) {
+  return classes.filter(Boolean).join(" ")
+}
 
 const ToastProvider = ToastPrimitives.Provider
 

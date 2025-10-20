@@ -7,7 +7,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 import App from "@/App.tsx";
 // Internal components
-import { Toaster } from "@/components/ui/toaster.tsx";
+import { Toaster } from "@/ui/toaster";
 import { WalletProvider } from "@/components/WalletProvider.tsx";
 import { WrongNetworkAlert } from "@/components/WrongNetworkAlert";
 
